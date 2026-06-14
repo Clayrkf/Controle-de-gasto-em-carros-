@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Garagem Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🚗 Garagem Dashboard</h1>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>Total de Carros</h2>
+      <p id="totalCars">0</p>
+    </div>
+
+    <div class="card">
+      <h2>Lucro Total</h2>
+      <p id="totalProfit">R$ 0</p>
+    </div>
+
+  </div>
+
+  <hr>
+
+  <h2>Adicionar Carro</h2>
+
+  <input id="name" placeholder="Nome do carro">
+  <input id="buy" placeholder="Valor compra">
+  <input id="sell" placeholder="Valor venda">
+  <input id="spot" placeholder="Vaga">
+
+  <label>
+    <input type="checkbox" id="estetica"> Estética
+  </label>
+
+  <label>
+    <input type="checkbox" id="tuning"> Tuning
+  </label>
+
+  <button onclick="addCar()">Adicionar</button>
+
+  <h2>Carros</h2>
+  <div id="list"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
